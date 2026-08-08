@@ -1,2 +1,24 @@
 # AI_Notes_wiki
 ai general information
+
+# Ollama vas OpenRouter
+They solve different problems
+
+## Ollama runs open-source AI models locally on your hardware
+Choose Ollama if you want 100% privacy, offline access, and zero token fees
+
+## OpenRouter is a cloud-based API aggregator that routes requests to hundreds of external AI models
+Choose OpenRouter if you want immediate access to massive proprietary models (like GPT-4 or Claude 3.5 Sonnet) 
+without needing expensive computer hardware
+
+### Summary Comparison
+
+| Feature | Ollama | OpenRouter |
+| :--- | :--- | :--- |
+| **Execution** | Local (Runs on your PC/Server) | Cloud (Runs on remote servers) |
+| **Cost Structure** | Free (Pay only for electricity) | Pay-per-token (Varies by model) |
+| **Privacy** | High (Data never leaves your machine) | Medium (Data goes to cloud providers) |
+| **Hardware Reqs** | High (Requires strong GPU/RAM) | None (Runs on any device) |
+| **Model Selection** | Open-source only (Llama 3, Qwen) | Comprehensive (Proprietary + Open-source) |
+| **Internet Required** | No (Works entirely offline) | Yes (Always required) |
+
