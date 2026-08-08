@@ -1,15 +1,25 @@
 # AI_Notes_wiki
 ai general information
 
+# link list
+
+[arena.ai](https://arena.ai/leaderboard)
+
+[Ollama](https://ollama.com)
+[openrouter](https://openrouter.ai)
+
+
 # Ollama vas OpenRouter
 They solve different problems
 
 ## Ollama runs open-source AI models locally on your hardware
 Choose Ollama if you want 100% privacy, offline access, and zero token fees
+[Ollama](https://ollama.com)
 
 ## OpenRouter is a cloud-based API aggregator that routes requests to hundreds of external AI models
 Choose OpenRouter if you want immediate access to massive proprietary models (like GPT-4 or Claude 3.5 Sonnet) 
 without needing expensive computer hardware
+[openrouter](https://openrouter.ai)
 
 ### Summary Comparison
 
