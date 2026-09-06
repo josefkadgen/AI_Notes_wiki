@@ -6,7 +6,10 @@ ai general information
 [arena.ai](https://arena.ai/leaderboard)
 
 [Ollama](https://ollama.com)
+
 [openrouter](https://openrouter.ai)
+
+[vLLM](https://vllm.ai/)
 
 
 # Ollama vas OpenRouter
@@ -31,4 +34,12 @@ without needing expensive computer hardware
 | **Hardware Reqs** | High (Requires strong GPU/RAM) | None (Runs on any device) |
 | **Model Selection** | Open-source only (Llama 3, Qwen) | Comprehensive (Proprietary + Open-source) |
 | **Internet Required** | No (Works entirely offline) | Yes (Always required) |
+
+
+## vLLM
+vLLM is an open-source, high-performance engine designed for running and serving Large Language Models (LLMs) in production environments. 
+Developed by researchers at UC Berkeley, its primary goal is to make LLM serving fast, cheap, and highly scalable.
+It acts as a backend server that takes an LLM (like Llama, Mistral, or Qwen) and exposes 
+it as an API (fully compatible with OpenAI's API format) so your applications can query it.
+
 
